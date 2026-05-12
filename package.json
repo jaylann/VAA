@@ -23,7 +23,7 @@
     "data:bootstrap": "npm run db:migrate && npm run ingest:mdbs && npm run ingest:mdbs-db && npm run ingest:protocols && npm run ingest:speeches && tsx scripts/select-prominent-mdbs.ts && npm run ingest:embeddings"
   },
   "dependencies": {
-    "fast-xml-parser": "^4.5.0",
+    "fast-xml-parser": "^5.7.0",
     "framer-motion": "^12.38.0",
     "next": "^16.2.6",
     "openai": "^4.77.0",
