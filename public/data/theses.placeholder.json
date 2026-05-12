@@ -1,0 +1,22 @@
+{
+  "ingestedAt": "2026-05-11T00:00:00Z",
+  "parliamentPeriod": 161,
+  "theses": [
+    {
+      "id": "buergergeld-grundsicherung",
+      "topic": "Soziales",
+      "thesis": "Das Bürgergeld soll zur neuen Grundsicherung umgebaut werden.",
+      "pollId": 6422,
+      "pollLabel": "Umgestaltung des Bürgergelds zur neuen Grundsicherung",
+      "pollDate": "2026-03-05",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/buergergeld-grundsicherung",
+      "fractions": {
+        "cdu_csu": { "position": "yes", "tally": { "yes": 195, "no": 0, "abstain": 2, "no_show": 11 }, "platformQuote": "Wir bauen das Bürgergeld zu einer neuen Grundsicherung um.", "platformSource": "CDU/CSU Wahlprogramm 2025, S. 12", "broken": false },
+        "spd":     { "position": "yes", "tally": { "yes": 110, "no": 4, "abstain": 1, "no_show": 5 },   "platformQuote": "Das Bürgergeld bleibt eine verlässliche soziale Sicherung.", "platformSource": "SPD Regierungsprogramm 2025, S. 33", "broken": true },
+        "afd":     { "position": "no",  "tally": { "yes": 1,   "no": 140, "abstain": 0, "no_show": 11 }, "platformQuote": "Das Bürgergeld in seiner jetzigen Form muss abgeschafft werden.", "platformSource": "AfD Programm 2025, S. 78", "broken": false },
+        "gruene":  { "position": "no",  "tally": { "yes": 2,   "no": 78,  "abstain": 1, "no_show": 4 },  "platformQuote": "Wir verteidigen das Bürgergeld als Schutz vor Armut.", "platformSource": "Grüne Wahlprogramm 2025, S. 51", "broken": false },
+        "linke":   { "position": "no",  "tally": { "yes": 0,   "no": 60,  "abstain": 1, "no_show": 3 },  "platformQuote": "Soziale Sicherheit darf nicht gekürzt werden.", "platformSource": "Linke Programm 2025, S. 22", "broken": false }
+      }
+    }
+  ]
+}

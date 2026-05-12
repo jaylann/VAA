@@ -1,0 +1,14 @@
+.claude/
+.next/
+node_modules/
+test-results/
+tests/
+playwright-report/
+.git/
+*.log
+/tmp/
+out/
+node-compile-cache/
+tsx-501/
+.env
+.env.local

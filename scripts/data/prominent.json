@@ -1,0 +1,147 @@
+[
+  {
+    "id": 32337,
+    "name": "Stephan Brandner",
+    "party": "afd"
+  },
+  {
+    "id": 66273,
+    "name": "Bernd Baumann",
+    "party": "afd"
+  },
+  {
+    "id": 78819,
+    "name": "Konstantin von Notz",
+    "party": "gruene"
+  },
+  {
+    "id": 78838,
+    "name": "Rolf Mützenich",
+    "party": "spd"
+  },
+  {
+    "id": 78993,
+    "name": "Jens Spahn",
+    "party": "cdu_csu"
+  },
+  {
+    "id": 79149,
+    "name": "Carsten Linnemann",
+    "party": "cdu_csu"
+  },
+  {
+    "id": 79215,
+    "name": "Karl Lauterbach",
+    "party": "spd"
+  },
+  {
+    "id": 79241,
+    "name": "Lars Klingbeil",
+    "party": "spd"
+  },
+  {
+    "id": 79294,
+    "name": "Anton Hofreiter",
+    "party": "gruene"
+  },
+  {
+    "id": 79316,
+    "name": "Hubertus Heil",
+    "party": "spd"
+  },
+  {
+    "id": 79317,
+    "name": "Mechthild Heil",
+    "party": "cdu_csu"
+  },
+  {
+    "id": 79325,
+    "name": "Britta Haßelmann",
+    "party": "gruene"
+  },
+  {
+    "id": 79334,
+    "name": "Gregor Gysi",
+    "party": "linke"
+  },
+  {
+    "id": 79387,
+    "name": "Saskia Esken",
+    "party": "spd"
+  },
+  {
+    "id": 79403,
+    "name": "Katharina Dröge",
+    "party": "gruene"
+  },
+  {
+    "id": 79405,
+    "name": "Harald Ebner",
+    "party": "gruene"
+  },
+  {
+    "id": 79429,
+    "name": "Franziska Brantner",
+    "party": "gruene"
+  },
+  {
+    "id": 79444,
+    "name": "Steffen Bilger",
+    "party": "cdu_csu"
+  },
+  {
+    "id": 79454,
+    "name": "Dietmar Bartsch",
+    "party": "linke"
+  },
+  {
+    "id": 108379,
+    "name": "Alice Weidel",
+    "party": "afd"
+  },
+  {
+    "id": 108761,
+    "name": "Markus Frohnmaier",
+    "party": "afd"
+  },
+  {
+    "id": 118559,
+    "name": "Friedrich Merz",
+    "party": "cdu_csu"
+  },
+  {
+    "id": 135391,
+    "name": "Nancy Faeser",
+    "party": "spd"
+  },
+  {
+    "id": 136025,
+    "name": "Frauke Heiligenstadt",
+    "party": "spd"
+  },
+  {
+    "id": 145755,
+    "name": "Tino Chrupalla",
+    "party": "afd"
+  },
+  {
+    "id": 146117,
+    "name": "Sören Pellmann",
+    "party": "linke"
+  },
+  {
+    "id": 149389,
+    "name": "Boris Pistorius",
+    "party": "spd"
+  },
+  {
+    "id": 149570,
+    "name": "Heidi Reichinnek",
+    "party": "linke"
+  },
+  {
+    "id": 175526,
+    "name": "Andreas Audretsch",
+    "party": "gruene"
+  }
+]

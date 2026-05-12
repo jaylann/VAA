@@ -1,0 +1,1153 @@
+{
+  "ingestedAt": "2026-05-11T21:35:37.351Z",
+  "parliamentPeriod": 161,
+  "theses": [
+    {
+      "id": "buergergeld-grundsicherung",
+      "topic": "Soziales",
+      "thesis": "Das Bürgergeld soll zu einer neuen Grundsicherung mit strengeren Mitwirkungspflichten und schärferen Sanktionen umgebaut werden.",
+      "pollId": 6422,
+      "pollLabel": "Umge­staltung des Bürgergelds zur neuen Grundsicherung (SGB II)",
+      "pollDate": "2026-03-05",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/umge-staltung-des-buergergelds-zur-neuen-grundsicherung-sgb-ii",
+      "fractions": {
+        "cdu_csu": {
+          "position": "yes",
+          "tally": {
+            "yes": 206,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 2
+          },
+          "platformQuote": "Wir schaffen das Bürgergeld in seiner jetzigen Form ab und ersetzen es durch eine neue Grundsicherung mit klaren Mitwirkungspflichten.",
+          "platformSource": "CDU/CSU Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "spd": {
+          "position": "yes",
+          "tally": {
+            "yes": 113,
+            "no": 0,
+            "abstain": 2,
+            "no_show": 5
+          },
+          "platformQuote": "Wir halten am Bürgergeld als sozialstaatlichem Fortschritt fest und lehnen pauschale Verschärfungen und Sanktionsspiralen ab.",
+          "platformSource": "SPD Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": true,
+          "promisedPosition": "no"
+        },
+        "afd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 132,
+            "abstain": 0,
+            "no_show": 18
+          },
+          "platformQuote": "Das Bürgergeld in seiner heutigen Form gehört abgeschafft; Leistungsempfänger müssen wieder spürbar zur Arbeitsaufnahme verpflichtet werden.",
+          "platformSource": "AfD Bundestagswahlprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "gruene": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 80,
+            "abstain": 0,
+            "no_show": 5
+          },
+          "platformQuote": "Wir verteidigen das Bürgergeld als Aufbruch hin zu einer Grundsicherung auf Augenhöhe und lehnen pauschal verschärfte Sanktionen ab.",
+          "platformSource": "Bündnis 90/Die Grünen Programm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "linke": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 55,
+            "abstain": 0,
+            "no_show": 9
+          },
+          "platformQuote": "Wir fordern eine sanktionsfreie Mindestsicherung deutlich oberhalb des heutigen Bürgergeldes und lehnen jede weitere Verschärfung kategorisch ab.",
+          "platformSource": "Die Linke Programm 2025 (Zusammenfassung)",
+          "broken": false
+        }
+      }
+    },
+    {
+      "id": "geas-anpassungsgesetz",
+      "topic": "Migration",
+      "thesis": "Deutschland soll das Gemeinsame Europäische Asylsystem (GEAS) mit beschleunigten Grenzverfahren und erweiterten Inhaftierungsmöglichkeiten national umsetzen.",
+      "pollId": 6419,
+      "pollLabel": "Anpassung des nationalen Rechts an die Reform des Gemeinsamen Europäischen Asylsystems (GEAS-Anpassungsgesetz)",
+      "pollDate": "2026-02-27",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/anpassung-des-nationalen-rechts-an-die-reform-des-gemeinsamen-europaeischen-asylsystems-geas-anpassungsgesetz",
+      "fractions": {
+        "cdu_csu": {
+          "position": "yes",
+          "tally": {
+            "yes": 203,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 5
+          },
+          "platformQuote": "Wir setzen die GEAS-Reform konsequent um und sorgen für schnelle Verfahren an den EU-Außengrenzen.",
+          "platformSource": "CDU/CSU Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "spd": {
+          "position": "yes",
+          "tally": {
+            "yes": 106,
+            "no": 1,
+            "abstain": 2,
+            "no_show": 11
+          },
+          "platformQuote": "Wir setzen die GEAS-Reform rechtsstaatlich und humanitär verantwortbar um, einschließlich verbindlicher Verfahren an den Außengrenzen.",
+          "platformSource": "SPD Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "afd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 128,
+            "abstain": 0,
+            "no_show": 23
+          },
+          "platformQuote": "Die EU-Asylpolitik hat versagt; Deutschland braucht echte Grenzkontrollen und nationale Zurückweisungen statt weiterer EU-Verfahren.",
+          "platformSource": "AfD Bundestagswahlprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "gruene": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 83,
+            "abstain": 0,
+            "no_show": 2
+          },
+          "platformQuote": "Wir lehnen Inhaftierung von Schutzsuchenden und faktische Mauern an den EU-Außengrenzen ab und stehen für ein humanitäres Asylrecht.",
+          "platformSource": "Bündnis 90/Die Grünen Programm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "linke": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 48,
+            "abstain": 0,
+            "no_show": 16
+          },
+          "platformQuote": "Wir lehnen die GEAS-Reform und jede Form von Lagerhaft an den Außengrenzen entschieden ab.",
+          "platformSource": "Die Linke Programm 2025 (Zusammenfassung)",
+          "broken": false
+        }
+      }
+    },
+    {
+      "id": "verbraucherrechte-digital",
+      "topic": "Digitales",
+      "thesis": "Verbraucherinnen und Verbraucher sollen beim digitalen Vertragsabschluss stärker geschützt werden, insbesondere durch klarere Kündigungs- und Bestätigungspflichten.",
+      "pollId": 6373,
+      "pollLabel": "Stärkung von Verbraucherrechten im digitalen Vertragsabschluss",
+      "pollDate": "2025-12-19",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/staerkung-von-verbraucherrechten-im-digitalen-vertragsabschluss",
+      "fractions": {
+        "cdu_csu": {
+          "position": "yes",
+          "tally": {
+            "yes": 191,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 17
+          },
+          "platformQuote": "Wir wollen einen modernen Verbraucherschutz, der digitale Geschäftsmodelle nicht überreguliert.",
+          "platformSource": "CDU/CSU Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "spd": {
+          "position": "yes",
+          "tally": {
+            "yes": 115,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 5
+          },
+          "platformQuote": "Wir stärken Verbraucherrechte im digitalen Raum, etwa durch leicht zugängliche Kündigungswege und Schutz vor Abo-Fallen.",
+          "platformSource": "SPD Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "afd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 123,
+            "abstain": 0,
+            "no_show": 28
+          },
+          "platformQuote": "Verbraucherschutz muss ohne neue Bürokratie für Unternehmen auskommen.",
+          "platformSource": "AfD Bundestagswahlprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "gruene": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 76,
+            "abstain": 0,
+            "no_show": 9
+          },
+          "platformQuote": "Wir wollen einen starken digitalen Verbraucherschutz mit klaren Rechten bei Abos, Dark Patterns und Plattformverträgen.",
+          "platformSource": "Bündnis 90/Die Grünen Programm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "linke": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 42,
+            "abstain": 0,
+            "no_show": 22
+          },
+          "platformQuote": "Wir fordern weitreichende Verbraucherrechte im Netz, klare Haftung für Plattformen und ein Ende intransparenter Abo-Modelle.",
+          "platformSource": "Die Linke Programm 2025 (Zusammenfassung)",
+          "broken": false
+        }
+      }
+    },
+    {
+      "id": "bundeswehr-irak",
+      "topic": "Außen & Verteidigung",
+      "thesis": "Der Einsatz der Bundeswehr im Irak zur Ausbildung und Beratung der irakischen Streitkräfte soll verlängert werden.",
+      "pollId": 6388,
+      "pollLabel": "Verlängerung des Bundeswehreinsatzes im Irak (Beschlussempfehlung)",
+      "pollDate": "2026-01-29",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/verlaengerung-des-bundeswehreinsatzes-im-irak-beschlussempfehlung",
+      "fractions": {
+        "cdu_csu": {
+          "position": "yes",
+          "tally": {
+            "yes": 198,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 10
+          },
+          "platformQuote": "Wir stehen zu unserer Bündnisverantwortung und unterstützen Stabilisierungseinsätze wie im Irak.",
+          "platformSource": "CDU/CSU Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "spd": {
+          "position": "yes",
+          "tally": {
+            "yes": 115,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 5
+          },
+          "platformQuote": "Wir stehen zu mandatierten Einsätzen wie im Irak, die der Stabilisierung der Region und der Bekämpfung des IS dienen.",
+          "platformSource": "SPD Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "afd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 131,
+            "abstain": 1,
+            "no_show": 19
+          },
+          "platformQuote": "Auslandseinsätze ohne klares deutsches Interesse lehnen wir ab; die Bundeswehr gehört zur Landes- und Bündnisverteidigung.",
+          "platformSource": "AfD Bundestagswahlprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "gruene": {
+          "position": "yes",
+          "tally": {
+            "yes": 75,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 10
+          },
+          "platformQuote": "Wir tragen den Ausbildungs- und Stabilisierungseinsatz im Irak im Rahmen der internationalen Anti-IS-Koalition mit.",
+          "platformSource": "Bündnis 90/Die Grünen Programm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "linke": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 56,
+            "abstain": 0,
+            "no_show": 8
+          },
+          "platformQuote": "Wir lehnen Auslandseinsätze der Bundeswehr grundsätzlich ab und fordern den Rückzug aus dem Irak.",
+          "platformSource": "Die Linke Programm 2025 (Zusammenfassung)",
+          "broken": false
+        }
+      }
+    },
+    {
+      "id": "energiesteuer-kraftstoffe",
+      "topic": "Klima & Energie",
+      "thesis": "Die Energiesteuer auf Kraftstoffe soll befristet abgesenkt werden, um Bürger und Wirtschaft zu entlasten.",
+      "pollId": 6495,
+      "pollLabel": "Temporäre Absenkung der Energiesteuer für Kraftstoffe",
+      "pollDate": "2026-04-24",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/temporaere-absenkung-der-energiesteuer-fuer-kraftstoffe",
+      "fractions": {
+        "cdu_csu": {
+          "position": "yes",
+          "tally": {
+            "yes": 201,
+            "no": 0,
+            "abstain": 1,
+            "no_show": 6
+          },
+          "platformQuote": "Wir entlasten Pendlerinnen und Pendler und senken Energiekosten – auch über die Energiesteuer.",
+          "platformSource": "CDU/CSU Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "spd": {
+          "position": "yes",
+          "tally": {
+            "yes": 113,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 7
+          },
+          "platformQuote": "Wir setzen auf gezielte Entlastungen für mittlere und kleine Einkommen statt auf pauschale Steuersenkungen für Sprit.",
+          "platformSource": "SPD Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": true,
+          "promisedPosition": "no"
+        },
+        "afd": {
+          "position": "yes",
+          "tally": {
+            "yes": 136,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 14
+          },
+          "platformQuote": "Wir wollen die Energiesteuer auf Kraftstoffe deutlich senken und CO2-Bepreisungen abschaffen.",
+          "platformSource": "AfD Bundestagswahlprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "gruene": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 76,
+            "abstain": 0,
+            "no_show": 9
+          },
+          "platformQuote": "Wir lehnen pauschale Spritpreis-Subventionen ab, weil sie klimaschädlich und sozial wenig zielgenau sind.",
+          "platformSource": "Bündnis 90/Die Grünen Programm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "linke": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 57,
+            "abstain": 0,
+            "no_show": 7
+          },
+          "platformQuote": "Wir wollen Pendlerinnen und Pendler entlasten, aber zielgerichtet – ohne Geschenke an Mineralölkonzerne.",
+          "platformSource": "Die Linke Programm 2025 (Zusammenfassung)",
+          "broken": false
+        }
+      }
+    },
+    {
+      "id": "staatsbuergerschaft-reform-beibehalten",
+      "topic": "Migration",
+      "thesis": "An den jüngsten Reformen des Staatsbürgerschaftsrechts (u.a. erleichterter Zugang) soll festgehalten und die Forderung nach deren Zurücknahme soll abgelehnt werden.",
+      "pollId": 6452,
+      "pollLabel": "Keine weitere Reform des Staatsbürgerschaftsrechts (Beschlussempfehlung)",
+      "pollDate": "2026-03-25",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/keine-weitere-reform-des-staatsbuergerschaftsrechts-beschlussempfehlung",
+      "fractions": {
+        "cdu_csu": {
+          "position": "yes",
+          "tally": {
+            "yes": 201,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 7
+          },
+          "platformQuote": "Wir nehmen die Turbo-Einbürgerung zurück und halten an klaren Voraussetzungen für die deutsche Staatsbürgerschaft fest.",
+          "platformSource": "CDU/CSU Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": true,
+          "promisedPosition": "no"
+        },
+        "spd": {
+          "position": "yes",
+          "tally": {
+            "yes": 103,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 16
+          },
+          "platformQuote": "Wir stehen zum modernisierten Staatsbürgerschaftsrecht und zur Möglichkeit der Mehrstaatigkeit.",
+          "platformSource": "SPD Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "afd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 134,
+            "abstain": 0,
+            "no_show": 16
+          },
+          "platformQuote": "Die Einbürgerung muss am Ende eines gelungenen Integrationsprozesses stehen, nicht am Anfang; das geltende Recht muss verschärft werden.",
+          "platformSource": "AfD Bundestagswahlprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "gruene": {
+          "position": "yes",
+          "tally": {
+            "yes": 78,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 7
+          },
+          "platformQuote": "Wir verteidigen das modernisierte Staatsbürgerschaftsrecht und treten für weitere Erleichterungen ein.",
+          "platformSource": "Bündnis 90/Die Grünen Programm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "linke": {
+          "position": "yes",
+          "tally": {
+            "yes": 56,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 8
+          },
+          "platformQuote": "Wir wollen die Einbürgerung weiter erleichtern und das kommunale Wahlrecht für Drittstaatsangehörige einführen.",
+          "platformSource": "Die Linke Programm 2025 (Zusammenfassung)",
+          "broken": false
+        }
+      }
+    },
+    {
+      "id": "energiepreisschock-iran",
+      "topic": "Wirtschaft & Steuern",
+      "thesis": "Die Forderung nach umfassenden Notfall-Entlastungspaketen (Steuersenkungen auf Energie, Aussetzung der CO₂-Bepreisung) angesichts möglicher Energiepreisschocks aus dem Iran-Krieg soll abgelehnt werden.",
+      "pollId": 6451,
+      "pollLabel": "Antrag zu Energiepreisschocks aufgrund des Irankriegs (Beschlussempfehlung)",
+      "pollDate": "2026-03-26",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/antrag-zu-energiepreisschocks-aufgrund-des-irankriegs-beschlussempfehlung",
+      "fractions": {
+        "cdu_csu": {
+          "position": "yes",
+          "tally": {
+            "yes": 203,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 5
+          },
+          "platformQuote": "Wir sorgen für stabile Energiepreise und entlasten Haushalte und Wirtschaft bei externen Preisschocks.",
+          "platformSource": "CDU/CSU Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": true,
+          "promisedPosition": "no"
+        },
+        "spd": {
+          "position": "yes",
+          "tally": {
+            "yes": 107,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 12
+          },
+          "platformQuote": "Wir schützen Haushalte und Industrie vor exzessiven Energiepreisspitzen und stehen für gezielte Entlastungen.",
+          "platformSource": "SPD Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "afd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 137,
+            "abstain": 0,
+            "no_show": 13
+          },
+          "platformQuote": "Hohe Energiepreise sind das Ergebnis verfehlter Energiepolitik; wir wollen Sanktionen überdenken und Kosten konsequent senken.",
+          "platformSource": "AfD Bundestagswahlprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "gruene": {
+          "position": "yes",
+          "tally": {
+            "yes": 80,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 5
+          },
+          "platformQuote": "Wir setzen auf strukturelle Antworten – günstige Erneuerbare und gezielte soziale Entlastung – statt fossiler Subventionsspiralen.",
+          "platformSource": "Bündnis 90/Die Grünen Programm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "linke": {
+          "position": "yes",
+          "tally": {
+            "yes": 54,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 10
+          },
+          "platformQuote": "Wir fordern einen Energiepreisdeckel für Haushalte und kleine Betriebe sowie eine Übergewinnsteuer für Energiekonzerne.",
+          "platformSource": "Die Linke Programm 2025 (Zusammenfassung)",
+          "broken": false
+        }
+      }
+    },
+    {
+      "id": "politikerbeleidigung-streichen",
+      "topic": "Bürgerrechte",
+      "thesis": "Der gesonderte Straftatbestand der Beleidigung von Personen des politischen Lebens (§ 188 StGB) soll abgeschafft werden.",
+      "pollId": 6391,
+      "pollLabel": "Streichung des Straftatbestandes der Politikerbeleidigung",
+      "pollDate": "2026-01-29",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/streichung-des-straftatbestandes-der-politikerbeleidigung",
+      "fractions": {
+        "cdu_csu": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 195,
+            "abstain": 0,
+            "no_show": 13
+          },
+          "platformQuote": "Wir schützen Mandatsträgerinnen und Mandatsträger wirksam vor Hass und Hetze und halten am verstärkten strafrechtlichen Schutz fest.",
+          "platformSource": "CDU/CSU Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "spd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 113,
+            "abstain": 0,
+            "no_show": 7
+          },
+          "platformQuote": "Wir stehen für einen wirksamen Schutz von Politikerinnen und Politikern sowie Engagierten vor digitaler Gewalt und Bedrohung.",
+          "platformSource": "SPD Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "afd": {
+          "position": "yes",
+          "tally": {
+            "yes": 133,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 18
+          },
+          "platformQuote": "Ein Sonderstrafrecht für Politiker ist mit der Meinungsfreiheit unvereinbar und gehört abgeschafft.",
+          "platformSource": "AfD Bundestagswahlprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "gruene": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 73,
+            "abstain": 0,
+            "no_show": 12
+          },
+          "platformQuote": "Wir wollen Politiker und Engagierte besser vor Hass im Netz schützen, statt strafrechtlichen Schutz zurückzunehmen.",
+          "platformSource": "Bündnis 90/Die Grünen Programm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "linke": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 58,
+            "abstain": 0,
+            "no_show": 6
+          },
+          "platformQuote": "Wir lehnen ein Sonderstrafrecht zum Schutz von Mandatsträgern ab und setzen auf zivilgesellschaftliche Mittel gegen Hass im Netz.",
+          "platformSource": "Die Linke Programm 2025 (Zusammenfassung)",
+          "broken": true,
+          "promisedPosition": "yes"
+        }
+      }
+    },
+    {
+      "id": "wehrdienst-modernisierung",
+      "topic": "Außen & Verteidigung",
+      "thesis": "Der Wehrdienst soll modernisiert und attraktiver gestaltet werden, mit einer freiwilligen Komponente und perspektivisch verpflichtenden Elementen.",
+      "pollId": 6359,
+      "pollLabel": "Modernisierung des Wehrdienstes",
+      "pollDate": "2025-12-05",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/modernisierung-des-wehrdienstes",
+      "fractions": {
+        "cdu_csu": {
+          "position": "yes",
+          "tally": {
+            "yes": 206,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 2
+          },
+          "platformQuote": "Wir wollen den Wehrdienst modernisieren und schrittweise wieder eine verpflichtende Komponente einführen, um Bundeswehr und Heimatschutz zukunftsfähig aufzustellen.",
+          "platformSource": "CDU/CSU Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "spd": {
+          "position": "yes",
+          "tally": {
+            "yes": 117,
+            "no": 1,
+            "abstain": 0,
+            "no_show": 2
+          },
+          "platformQuote": "Wir setzen auf einen attraktiven freiwilligen Wehrdienst und lehnen eine Rückkehr zur allgemeinen Wehrpflicht ab.",
+          "platformSource": "SPD Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": true,
+          "promisedPosition": "no"
+        },
+        "afd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 138,
+            "abstain": 0,
+            "no_show": 13
+          },
+          "platformQuote": "Wir fordern die Wiedereinführung der allgemeinen Wehrpflicht als Kern einer einsatzbereiten Bundeswehr.",
+          "platformSource": "AfD Bundestagswahlprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "gruene": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 77,
+            "abstain": 1,
+            "no_show": 7
+          },
+          "platformQuote": "Wir setzen auf eine professionelle, attraktive Bundeswehr und lehnen die Wiedereinführung einer Wehrpflicht ab.",
+          "platformSource": "Bündnis 90/Die Grünen Programm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "linke": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 55,
+            "abstain": 0,
+            "no_show": 9
+          },
+          "platformQuote": "Wir lehnen jede Form der Wehrpflicht und eine zusätzliche Militarisierung der Gesellschaft ab.",
+          "platformSource": "Die Linke Programm 2025 (Zusammenfassung)",
+          "broken": false
+        }
+      }
+    },
+    {
+      "id": "rentenniveau-stabilisierung",
+      "topic": "Soziales",
+      "thesis": "Das gesetzliche Rentenniveau soll bei mindestens 48 Prozent stabilisiert und Kindererziehungszeiten in der Rente gleichgestellt werden.",
+      "pollId": 6356,
+      "pollLabel": "Stabilisierung des Rentenniveaus und Gleichstellung der Kindererziehungszeiten",
+      "pollDate": "2025-12-05",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/stabilisierung-des-rentenniveaus-und-gleichstellung-der-kindererziehungszeiten",
+      "fractions": {
+        "cdu_csu": {
+          "position": "yes",
+          "tally": {
+            "yes": 198,
+            "no": 7,
+            "abstain": 2,
+            "no_show": 1
+          },
+          "platformQuote": "Wir wollen die Rente generationengerecht sichern – ohne dauerhafte Festschreibung des Rentenniveaus auf Kosten der Jüngeren.",
+          "platformSource": "CDU/CSU Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": true,
+          "promisedPosition": "no"
+        },
+        "spd": {
+          "position": "yes",
+          "tally": {
+            "yes": 120,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 0
+          },
+          "platformQuote": "Wir sichern das Rentenniveau dauerhaft bei mindestens 48 Prozent und werten Erziehungs- und Pflegezeiten weiter auf.",
+          "platformSource": "SPD Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "afd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 140,
+            "abstain": 0,
+            "no_show": 11
+          },
+          "platformQuote": "Wir wollen die gesetzliche Rente stärken, Kürzungen verhindern und die Mütterrente vollständig angleichen.",
+          "platformSource": "AfD Bundestagswahlprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "gruene": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 77,
+            "abstain": 0,
+            "no_show": 8
+          },
+          "platformQuote": "Wir sichern das Rentenniveau und ergänzen die gesetzliche Rente um eine Bürgerversicherung mit fairer Lastenverteilung.",
+          "platformSource": "Bündnis 90/Die Grünen Programm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "linke": {
+          "position": "split",
+          "tally": {
+            "yes": 0,
+            "no": 0,
+            "abstain": 50,
+            "no_show": 14
+          },
+          "platformQuote": "Wir fordern eine solidarische Rentenversicherung mit Mindestrente von 1.500 Euro und ein Niveau deutlich oberhalb von 48 Prozent.",
+          "platformSource": "Die Linke Programm 2025 (Zusammenfassung)",
+          "broken": false
+        }
+      }
+    },
+    {
+      "id": "verbrenner-verbot-erhalten",
+      "topic": "Klima & Energie",
+      "thesis": "Das EU-weite Verbrenner-Aus für neue PKW ab 2035 soll bestehen bleiben und nicht abgeschafft werden.",
+      "pollId": 6286,
+      "pollLabel": "Keine Abschaffung des Verbrenner-Verbots (Beschlussempfehlung)",
+      "pollDate": "2025-10-16",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/keine-abschaffung-des-verbrenner-verbots-beschlussempfehlung",
+      "fractions": {
+        "cdu_csu": {
+          "position": "yes",
+          "tally": {
+            "yes": 199,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 9
+          },
+          "platformQuote": "Wir wollen das pauschale Verbrenner-Aus 2035 zurücknehmen und auf Technologieoffenheit setzen.",
+          "platformSource": "CDU/CSU Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": true,
+          "promisedPosition": "no"
+        },
+        "spd": {
+          "position": "yes",
+          "tally": {
+            "yes": 109,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 11
+          },
+          "platformQuote": "Wir halten am europäischen Klimaziel 2035 fest und sorgen für einen sozialverträglichen Hochlauf der Elektromobilität.",
+          "platformSource": "SPD Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "afd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 138,
+            "abstain": 0,
+            "no_show": 13
+          },
+          "platformQuote": "Wir lehnen das Verbrenner-Verbot ab und treten für den Erhalt der deutschen Automobilindustrie ein.",
+          "platformSource": "AfD Bundestagswahlprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "gruene": {
+          "position": "yes",
+          "tally": {
+            "yes": 72,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 13
+          },
+          "platformQuote": "Wir verteidigen das Verbrenner-Aus 2035 als Eckpfeiler für Klimaschutz und die Zukunft der europäischen Autoindustrie.",
+          "platformSource": "Bündnis 90/Die Grünen Programm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "linke": {
+          "position": "yes",
+          "tally": {
+            "yes": 52,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 12
+          },
+          "platformQuote": "Wir stehen zum Ende des Verbrennungsmotors und fordern flankierend bezahlbare Mobilitätsalternativen für alle.",
+          "platformSource": "Die Linke Programm 2025 (Zusammenfassung)",
+          "broken": false
+        }
+      }
+    },
+    {
+      "id": "luxusfluege-besteuern",
+      "topic": "Klima & Energie",
+      "thesis": "Privatjets und sogenannte 'Luxusflüge' sollen durch eine zusätzliche Sondersteuer stärker belastet werden.",
+      "pollId": 6354,
+      "pollLabel": "Besteuerung von Luxusflügen",
+      "pollDate": "2025-12-04",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/besteuerung-von-luxusfluegen",
+      "fractions": {
+        "cdu_csu": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 199,
+            "abstain": 0,
+            "no_show": 9
+          },
+          "platformQuote": "Wir lehnen neue Sonderabgaben auf Mobilität ab und setzen auf marktwirtschaftliche Klimainstrumente.",
+          "platformSource": "CDU/CSU Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "spd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 114,
+            "abstain": 0,
+            "no_show": 6
+          },
+          "platformQuote": "Wir wollen, dass auch hohe Einkommen und besonders klimaschädliche Konsumformen einen gerechten Beitrag leisten.",
+          "platformSource": "SPD Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "afd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 138,
+            "abstain": 0,
+            "no_show": 13
+          },
+          "platformQuote": "Wir lehnen weitere Klimasteuern und Sonderabgaben ab.",
+          "platformSource": "AfD Bundestagswahlprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "gruene": {
+          "position": "yes",
+          "tally": {
+            "yes": 79,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 6
+          },
+          "platformQuote": "Wir wollen Privatjets steuerlich konsequent belasten – wer das Klima am stärksten belastet, soll auch zahlen.",
+          "platformSource": "Bündnis 90/Die Grünen Programm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "linke": {
+          "position": "yes",
+          "tally": {
+            "yes": 54,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 10
+          },
+          "platformQuote": "Wir fordern eine deutliche Sondersteuer auf Privatjets und Luxusgüter sowie eine Übergewinnsteuer für Großkonzerne.",
+          "platformSource": "Die Linke Programm 2025 (Zusammenfassung)",
+          "broken": false
+        }
+      }
+    },
+    {
+      "id": "familiennachzug-aussetzen",
+      "topic": "Migration",
+      "thesis": "Der Familiennachzug für subsidiär Schutzberechtigte soll für mindestens zwei Jahre ausgesetzt werden.",
+      "pollId": 6155,
+      "pollLabel": "Aussetzung des Familiennachzugs für subsidiär Schutzberechtigte",
+      "pollDate": "2025-06-27",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/aussetzung-des-familiennachzugs-fuer-subsidiaer-schutzberechtigte",
+      "fractions": {
+        "cdu_csu": {
+          "position": "yes",
+          "tally": {
+            "yes": 202,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 6
+          },
+          "platformQuote": "Wir setzen den Familiennachzug für subsidiär Schutzberechtigte aus, um die Aufnahmekapazitäten von Kommunen zu entlasten.",
+          "platformSource": "CDU/CSU Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "spd": {
+          "position": "yes",
+          "tally": {
+            "yes": 117,
+            "no": 2,
+            "abstain": 0,
+            "no_show": 1
+          },
+          "platformQuote": "Wir stehen zum Schutz der Familieneinheit und lehnen pauschale Aussetzungen des Familiennachzugs grundsätzlich ab.",
+          "platformSource": "SPD Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": true,
+          "promisedPosition": "no"
+        },
+        "afd": {
+          "position": "yes",
+          "tally": {
+            "yes": 125,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 26
+          },
+          "platformQuote": "Wir fordern den vollständigen Stopp des Familiennachzugs für subsidiär Schutzberechtigte.",
+          "platformSource": "AfD Bundestagswahlprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "gruene": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 80,
+            "abstain": 0,
+            "no_show": 5
+          },
+          "platformQuote": "Wir lehnen die Aussetzung des Familiennachzugs ab; das Recht auf Familienleben darf nicht zur Manövriermasse werden.",
+          "platformSource": "Bündnis 90/Die Grünen Programm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "linke": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 51,
+            "abstain": 0,
+            "no_show": 13
+          },
+          "platformQuote": "Wir wollen den Familiennachzug erleichtern und lehnen jede Aussetzung ab.",
+          "platformSource": "Die Linke Programm 2025 (Zusammenfassung)",
+          "broken": false
+        }
+      }
+    },
+    {
+      "id": "mietwucher-gesetz",
+      "topic": "Soziales",
+      "thesis": "Mietwucher soll durch ein neues Gesetz wirksam unterbunden werden, etwa durch klare gesetzliche Obergrenzen und schärfere Sanktionen.",
+      "pollId": 6311,
+      "pollLabel": "Mietwuchergesetz",
+      "pollDate": "2025-11-06",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/mietwuchergesetz",
+      "fractions": {
+        "cdu_csu": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 196,
+            "abstain": 0,
+            "no_show": 12
+          },
+          "platformQuote": "Wir setzen auf Wohnungsbau und ausgewogenen Mieterschutz statt auf starre staatliche Mietobergrenzen.",
+          "platformSource": "CDU/CSU Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "spd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 116,
+            "abstain": 0,
+            "no_show": 4
+          },
+          "platformQuote": "Wir wollen Mietwucher konsequent bekämpfen und Mieten in angespannten Wohnungsmärkten wirksam deckeln.",
+          "platformSource": "SPD Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": true,
+          "promisedPosition": "yes"
+        },
+        "afd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 128,
+            "abstain": 0,
+            "no_show": 23
+          },
+          "platformQuote": "Wir lehnen weitere staatliche Eingriffe in den Mietmarkt ab und setzen auf mehr Bauen und Eigentumserwerb.",
+          "platformSource": "AfD Bundestagswahlprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "gruene": {
+          "position": "yes",
+          "tally": {
+            "yes": 75,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 10
+          },
+          "platformQuote": "Wir wollen Mietwucher klar verbieten und Mieterinnen und Mieter besser vor Verdrängung schützen.",
+          "platformSource": "Bündnis 90/Die Grünen Programm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "linke": {
+          "position": "yes",
+          "tally": {
+            "yes": 55,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 9
+          },
+          "platformQuote": "Wir fordern einen bundesweiten Mietendeckel und ein wirksames Mietwucherverbot mit empfindlichen Strafen.",
+          "platformSource": "Die Linke Programm 2025 (Zusammenfassung)",
+          "broken": false
+        }
+      }
+    },
+    {
+      "id": "visa-afghanistan-aufnahmezusagen",
+      "topic": "Migration",
+      "thesis": "Afghaninnen und Afghanen mit einer rechtsverbindlichen Aufnahmezusage Deutschlands sollen die zugesagten Visa zeitnah erhalten.",
+      "pollId": 6353,
+      "pollLabel": "Visa für afghanische Staatsangehörige mit Aufnahmezusage erteilen",
+      "pollDate": "2025-12-03",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/visa-fuer-afghanische-staatsangehoerige-mit-aufnahmezusage-erteilen",
+      "fractions": {
+        "cdu_csu": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 195,
+            "abstain": 0,
+            "no_show": 13
+          },
+          "platformQuote": "Wir setzen das Bundesaufnahmeprogramm Afghanistan aus und überprüfen bestehende Aufnahmezusagen sicherheitsbezogen.",
+          "platformSource": "CDU/CSU Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "spd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 110,
+            "abstain": 0,
+            "no_show": 10
+          },
+          "platformQuote": "Wir stehen zu unseren Zusagen gegenüber afghanischen Ortskräften und besonders gefährdeten Personen.",
+          "platformSource": "SPD Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": true,
+          "promisedPosition": "yes"
+        },
+        "afd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 135,
+            "abstain": 0,
+            "no_show": 16
+          },
+          "platformQuote": "Wir lehnen weitere Aufnahmeprogramme aus Afghanistan ab.",
+          "platformSource": "AfD Bundestagswahlprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "gruene": {
+          "position": "yes",
+          "tally": {
+            "yes": 76,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 9
+          },
+          "platformQuote": "Wir setzen das Aufnahmeprogramm Afghanistan fort und stehen zu erteilten Schutzzusagen.",
+          "platformSource": "Bündnis 90/Die Grünen Programm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "linke": {
+          "position": "yes",
+          "tally": {
+            "yes": 53,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 11
+          },
+          "platformQuote": "Wir fordern die Einhaltung aller Aufnahmezusagen und die Ausweitung der Schutzaufnahme aus Afghanistan.",
+          "platformSource": "Die Linke Programm 2025 (Zusammenfassung)",
+          "broken": false
+        }
+      }
+    },
+    {
+      "id": "corona-untersuchungsausschuss-ablehnen",
+      "topic": "Bürgerrechte",
+      "thesis": "Auf einen Untersuchungsausschuss des Bundestages zur Aufarbeitung der Corona-Pandemie soll verzichtet werden.",
+      "pollId": 6170,
+      "pollLabel": "Keinen Untersuchungsausschuss zur Aufarbeitung der Corona-Pandemie einsetzen (Beschlussempfehlung)",
+      "pollDate": "2025-07-10",
+      "pollUrl": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/keinen-untersuchungsausschuss-zur-aufarbeitung-der-corona-pandemie-einsetzen-beschlussempfehlung",
+      "fractions": {
+        "cdu_csu": {
+          "position": "yes",
+          "tally": {
+            "yes": 200,
+            "no": 0,
+            "abstain": 1,
+            "no_show": 7
+          },
+          "platformQuote": "Wir wollen eine umfassende Aufarbeitung der Pandemiepolitik, bevorzugt durch eine Enquete-Kommission statt eines Untersuchungsausschusses.",
+          "platformSource": "CDU/CSU Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "spd": {
+          "position": "yes",
+          "tally": {
+            "yes": 112,
+            "no": 1,
+            "abstain": 0,
+            "no_show": 7
+          },
+          "platformQuote": "Wir treten für eine sachorientierte Auswertung der Pandemiepolitik ein; einen Untersuchungsausschuss sehen wir nicht als geeignetes Mittel.",
+          "platformSource": "SPD Regierungsprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "afd": {
+          "position": "no",
+          "tally": {
+            "yes": 0,
+            "no": 145,
+            "abstain": 0,
+            "no_show": 6
+          },
+          "platformQuote": "Wir fordern einen Untersuchungsausschuss zur lückenlosen Aufarbeitung aller Corona-Maßnahmen und ihrer Folgen.",
+          "platformSource": "AfD Bundestagswahlprogramm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "gruene": {
+          "position": "yes",
+          "tally": {
+            "yes": 83,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 2
+          },
+          "platformQuote": "Wir unterstützen eine umfassende parlamentarische Aufarbeitung der Pandemiepolitik in geeigneter Form.",
+          "platformSource": "Bündnis 90/Die Grünen Programm 2025 (Zusammenfassung)",
+          "broken": false
+        },
+        "linke": {
+          "position": "yes",
+          "tally": {
+            "yes": 54,
+            "no": 0,
+            "abstain": 0,
+            "no_show": 10
+          },
+          "platformQuote": "Wir wollen die Corona-Maßnahmen kritisch aufarbeiten und Verantwortung für gesellschaftliche und soziale Härten benennen.",
+          "platformSource": "Die Linke Programm 2025 (Zusammenfassung)",
+          "broken": false
+        }
+      }
+    }
+  ]
+}

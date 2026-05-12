@@ -1,0 +1,20 @@
+providers = ["node"]
+
+[variables]
+NODE_VERSION = "22"
+NPM_CONFIG_PRODUCTION = "false"
+NEXT_TELEMETRY_DISABLED = "1"
+
+[phases.setup]
+nixPkgs = ["nodejs_22"]
+
+[phases.install]
+cmds = ["npm ci --no-audit --no-fund"]
+cacheDirectories = []
+
+[phases.build]
+cmds = ["npm run build"]
+cacheDirectories = []
+
+[start]
+cmd = "npm run db:migrate && node .next/standalone/server.js"
